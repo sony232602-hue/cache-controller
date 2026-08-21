@@ -1,0 +1,31 @@
+========================================
+        CACHE CONTROLLER TEST
+========================================
+
+TEST 1: RESET
+Reset completed at time 20
+
+TEST 2: FIRST READ - EXPECT MISS
+[CPU READ ] Address=00000000 Data=AAAA0000
+
+TEST 3: SECOND READ - EXPECT HIT
+[CPU READ ] Address=00000000 Data=AAAA0000
+
+TEST 4: READ SECOND WORD
+[CPU READ ] Address=00000004 Data=AAAA0001
+
+TEST 5: WRITE HIT
+[CPU WRITE] Address=00000004 Data=DEADBEEF
+
+TEST 6: READ WRITTEN DATA
+[CPU READ ] Address=00000004 Data=DEADBEEF
+
+TEST 7: CACHE LINE REPLACEMENT
+[CPU READ ] Address=00000100 Data=BBBB0000
+
+TEST 8: ORIGINAL LINE - EXPECT MISS
+[CPU READ ] Address=00000000 Data=AAAA0000
+
+========================================
+       SIMULATION COMPLETE
+========================================
